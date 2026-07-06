@@ -1,5 +1,5 @@
 # Kanji-Flashcard
- an AI Agent designed to assist 2nd-grade elementary school teachers by creating Kanji Flashcards for daily   lessons.
+ AI Agent designed to assist 2nd-grade elementary school teachers by creating Kanji Flashcards for daily   lessons.
  ### 📂 Codebase Files
 
   The following files have been created inside the project workspace:
